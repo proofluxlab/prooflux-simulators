@@ -26,7 +26,7 @@ Every simulator starts with a simple question — *what happens if…?* — and 
 
 **Dipkanta Majhi** — Prooflux Lab, India
 
-- GitHub: [@dipmajhi8-a11y](https://github.com/dipmajhi8-a11y)
+- GitHub: [@proofluxlab](https://github.com/proofluxlab)
 - YouTube: [Prooflux Lab](https://www.youtube.com/@proofluxlab)
 
 ## 📄 License
